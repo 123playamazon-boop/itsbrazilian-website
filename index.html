@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>It's Brazilian — The Brazilian Body Ritual</title>
+<meta name="description" content="The 4-step Brazilian body ritual — bottled. Made with cupuaçu, açaí and guaraná. Trusted by 50,000+ women.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --sand:#FFFBED;
+  --cream:#FFF8E8;
+  --acai:#3B0F2A;
+  --wine:#A8365E;
+  --sun:#FFCB05;
+  --sun-deep:#F2B400;
+  --hot-pink:#FF4D8D;
+  --coral:#FF7A2E;
+  --orange:#FF6E2A;
+  --tangerine:#FFB166;
+  --sunset:#FFD3A0;
+  --teal:#00B4B7;
+  --caramel:#D9A06B;
+  --forest:#2C4A3E;
+  --gold:#F2B842;
+  --night:#1A1A1A;
+  --muted:#7A6E60;
+  --border:rgba(166,80,30,.12);
+  --display:'DM Serif Display',serif;
+  --serif:'Cormorant Garamond',serif;
+  --sans:'Inter',-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--night);background:var(--sand);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+video{display:block}
+
+.display{font-family:var(--display);font-weight:400;letter-spacing:-0.01em}
+.serif{font-family:var(--serif)}
+.eyebrow{font-size:.7rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--hot-pink);display:inline-block}
+.eyebrow-light{color:var(--tangerine)}
+.container{max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+
+/* ===== HEADER ===== */
+.header{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.4rem clamp(1.25rem,3vw,3rem);transition:all .35s ease}
+.header.scrolled{background:rgba(245,239,230,.93);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:.85rem clamp(1.25rem,3vw,3rem);border-bottom:1px solid rgba(0,0,0,.04)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;max-width:1440px;margin:0 auto}
+.logo{font-family:var(--display);font-size:1.4rem;color:var(--night);letter-spacing:.02em}
+.header.hero-mode:not(.scrolled) .logo,.header.hero-mode:not(.scrolled) .nav a,.header.hero-mode:not(.scrolled) .nav-icons button{color:#fff}
+.nav{display:flex;gap:2.25rem}
+.nav a{font-size:.85rem;font-weight:400;letter-spacing:.04em;position:relative}
+.nav a:after{content:'';position:absolute;bottom:-6px;left:50%;width:0;height:1px;background:currentColor;transition:all .3s}
+.nav a:hover:after{width:100%;left:0}
+.nav-icons{display:flex;gap:1.25rem;align-items:center}
+.nav-icons button{font-size:.85rem;letter-spacing:.04em}
+.cart-btn{position:relative}
+.cart-count{position:absolute;top:-8px;right:-12px;background:var(--coral);color:#fff;font-size:.6rem;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600}
+.menu-toggle{display:none;width:24px;height:18px;flex-direction:column;justify-content:space-between}
+.menu-toggle span{display:block;height:1px;background:currentColor;width:100%}
+@media (max-width:920px){.nav{display:none}.menu-toggle{display:flex}.nav-icons .icon-search{display:none}}
+
+/* ===== HERO with VIDEO ===== */
+.hero{position:relative;height:100vh;min-height:680px;display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.hero-video-wrap{position:absolute;inset:0;z-index:1;background:#3B0F2A}
+.hero-video-wrap video{width:100%;height:100%;object-fit:cover;filter:saturate(1.05) brightness(.98)}
+.hero-video-wrap::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.1) 35%,rgba(59,15,42,.55) 100%);pointer-events:none}
+.hero-content{position:relative;z-index:3;width:100%;max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem) clamp(3rem,7vw,6rem)}
+.hero-eyebrow{color:rgba(255,255,255,.85);font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;margin-bottom:1.5rem;display:inline-block;opacity:0;animation:fadeUp 1s .3s forwards}
+.hero h1{font-family:var(--display);font-size:clamp(3rem,9vw,8rem);line-height:.92;font-weight:400;letter-spacing:-.025em;margin-bottom:1.75rem;max-width:14ch;opacity:0;animation:fadeUp 1.1s .5s forwards}
+.hero h1 em{font-style:italic;color:#fde8d4}
+.hero-sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,1.4vw,1.35rem);font-weight:300;max-width:34rem;line-height:1.55;margin-bottom:2.25rem;opacity:0;animation:fadeUp 1.1s .8s forwards;color:rgba(255,255,255,.92)}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;opacity:0;animation:fadeUp 1.1s 1s forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1.1rem 2.4rem;background:var(--hot-pink);color:#fff;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;transition:all .35s cubic-bezier(.4,0,.2,1);border:1px solid transparent;border-radius:999px}
+.btn:hover{background:#E63878;color:#fff;transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,77,141,.35)}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:999px}
+.btn-outline:hover{background:#fff;color:var(--acai);border-color:#fff}
+.btn-acai{background:var(--acai);color:#fff;border-radius:999px}
+.btn-acai:hover{background:var(--hot-pink);color:#fff;box-shadow:0 12px 30px rgba(255,77,141,.35)}
+.btn-sun{background:var(--sun);color:var(--acai);border-radius:999px}
+.btn-sun:hover{background:var(--sun-deep);color:var(--acai);box-shadow:0 12px 30px rgba(255,203,5,.4)}
+.btn-coral{background:var(--coral);color:#fff;border-radius:999px}
+.btn-coral:hover{background:var(--hot-pink);color:#fff}
+.btn-arrow::after{content:'→';font-size:1.05rem;transition:transform .25s}
+.btn-arrow:hover::after{transform:translateX(4px)}
+
+.scroll-cue{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:3;color:rgba(255,255,255,.7);font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:.75rem;animation:bounce 2s infinite}
+.scroll-cue::after{content:'';width:1px;height:32px;background:rgba(255,255,255,.5)}
+@keyframes bounce{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+/* ===== MARQUEE ===== */
+.marquee{background:var(--sun);color:var(--acai);padding:.95rem 0;overflow:hidden;white-space:nowrap;font-weight:500}
+.marquee-dark{background:var(--acai);color:var(--sand)}
+
+/* ===== WAVE DIVIDERS ===== */
+.wave-divider{display:block;width:100%;height:60px;line-height:0}
+.wave-divider svg{width:100%;height:100%;display:block}
+@media (max-width:600px){.wave-divider{height:40px}}
+
+/* ===== BORN IN RIO STAMP ===== */
+.rio-stamp{position:absolute;width:150px;height:150px;border-radius:50%;background:var(--sun);display:flex;align-items:center;justify-content:center;color:var(--acai);z-index:10;box-shadow:0 12px 40px rgba(0,0,0,.18)}
+.rio-stamp::before{content:'';position:absolute;inset:8px;border:1px dashed var(--acai);border-radius:50%;opacity:.4}
+.rio-stamp .ring{position:absolute;inset:0;animation:spin 30s linear infinite}
+.rio-stamp .center{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.rio-stamp .center .sun-icon{width:28px;height:28px;color:var(--acai)}
+.rio-stamp .center .label{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;font-family:var(--sans);font-weight:700;color:var(--acai)}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@media (max-width:768px){.rio-stamp{width:110px;height:110px}.rio-stamp .center .sun-icon{width:22px;height:22px}.rio-stamp .center .label{font-size:.48rem}}
+.marquee-track{display:inline-flex;animation:scroll 36s linear infinite;font-family:var(--serif);font-style:italic;font-size:.95rem;letter-spacing:.04em}
+.marquee-track span{padding:0 2.5rem;display:inline-flex;align-items:center;gap:1rem}
+.marquee-track span::after{content:'✦';font-size:.7rem;color:#fff;margin-left:2rem;opacity:.7}
+.marquee-dark .marquee-track span::after{color:var(--coral);opacity:1}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ===== SECTIONS ===== */
+section{padding:clamp(4.5rem,8vw,8.5rem) 0;position:relative}
+
+/* ===== MANIFESTO (CINEMATIC) ===== */
+.manifesto{text-align:center;background:linear-gradient(180deg,#FFF8D6 0%,#FFE99B 50%,#FFCB05 100%);min-height:90vh;display:flex;align-items:center;padding:clamp(5rem,10vw,9rem) 0;position:relative}
+.manifesto::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 30%,rgba(255,122,46,.06),transparent 70%);pointer-events:none}
+.manifesto-inner{max-width:64rem;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem);position:relative}
+.manifesto h2{font-family:var(--display);font-size:clamp(2.2rem,6.5vw,5.6rem);line-height:1.05;font-weight:400;margin:2rem 0 2.5rem;letter-spacing:-.022em}
+.manifesto h2 em{font-style:italic;color:var(--hot-pink)}
+.manifesto p{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,1.6vw,1.55rem);color:var(--night);line-height:1.6;font-weight:300;max-width:48rem;margin:0 auto;opacity:.78}
+.manifesto p strong{font-family:var(--display);font-style:italic;font-size:1.18em;color:var(--hot-pink);font-weight:400;letter-spacing:-.01em;display:block;margin-top:1.5rem;opacity:1}
+.divider{width:48px;height:1px;background:var(--orange);margin:2.5rem auto;border:0}
+
+/* ===== EDITORIAL SPLIT ===== */
+.editorial-split{padding:0;background:var(--sand);overflow:hidden}
+.editorial-split-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;min-height:640px}
+.editorial-split.reversed .editorial-split-grid{grid-template-columns:1fr 1.05fr}
+@media (max-width:900px){.editorial-split-grid,.editorial-split.reversed .editorial-split-grid{grid-template-columns:1fr}}
+.editorial-image{position:relative;overflow:hidden;min-height:480px}
+.editorial-image img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.editorial-split:hover .editorial-image img{transform:scale(1.04)}
+.editorial-image-caption{position:absolute;bottom:1.5rem;left:1.5rem;color:#fff;font-family:var(--serif);font-style:italic;font-size:.95rem;letter-spacing:.05em;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.editorial-text{padding:clamp(2.5rem,6vw,6rem);display:flex;flex-direction:column;justify-content:center}
+.editorial-text h2{font-family:var(--display);font-size:clamp(2rem,4.5vw,3.6rem);font-weight:400;line-height:1.1;margin:1.4rem 0 1.85rem;letter-spacing:-.015em}
+.editorial-text h2 em{font-style:italic;color:var(--hot-pink)}
+.editorial-text p{font-family:var(--serif);font-size:1.18rem;font-style:italic;color:var(--muted);line-height:1.65;font-weight:300;margin-bottom:1rem}
+.editorial-text p strong{font-weight:500;font-style:normal;color:var(--night)}
+.editorial-text .btn{align-self:flex-start;margin-top:1.5rem}
+
+/* ===== RITUAL ===== */
+.ritual{background:var(--acai);color:var(--sand);overflow:hidden}
+.ritual-header{text-align:center;max-width:48rem;margin:0 auto 4.5rem;padding:0 clamp(1.25rem,3vw,3rem)}
+.ritual-header h2{font-family:var(--display);font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.05;font-weight:400;margin:1.6rem 0 2rem;letter-spacing:-.02em}
+.ritual-header h2 em{font-style:italic;color:var(--coral)}
+.ritual-header p{font-family:var(--serif);font-style:italic;font-size:1.18rem;color:rgba(245,239,230,.7);font-weight:300}
+.ritual-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(2rem,3vw,3rem);max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:1024px){.ritual-grid{grid-template-columns:repeat(2,1fr);gap:3rem}}
+@media (max-width:560px){.ritual-grid{grid-template-columns:1fr;gap:2.5rem}}
+.ritual-step{text-align:center}
+.ritual-step .num{display:inline-flex;font-family:var(--display);font-size:3.4rem;color:var(--coral);line-height:1;width:64px;height:64px;background:var(--acai);border:1px solid rgba(224,120,86,.3);border-radius:50%;align-items:center;justify-content:center;margin-bottom:1.5rem;font-style:italic}
+.ritual-step h3{font-family:var(--display);font-size:1.65rem;font-weight:400;margin-bottom:.85rem;letter-spacing:.02em}
+.ritual-step p{font-size:.95rem;color:rgba(245,239,230,.62);line-height:1.65;font-weight:300;max-width:14rem;margin:0 auto}
+
+/* ===== PRODUCTS ===== */
+.products{background:var(--cream)}
+.products-header{text-align:center;margin-bottom:4rem;padding:0 clamp(1.25rem,3vw,3rem)}
+.products-header h2{font-family:var(--display);font-size:clamp(1.85rem,4vw,3rem);font-weight:400;margin:1.2rem 0 1.5rem;line-height:1.15}
+.products-header h2 em{font-style:italic;color:var(--hot-pink)}
+.products-header p{font-family:var(--serif);font-size:1.15rem;font-style:italic;color:var(--muted);max-width:36rem;margin:0 auto}
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,2.5vw,2.5rem);max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:900px){.products-grid{grid-template-columns:1fr;max-width:24rem}}
+.product{display:block;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.product:hover{transform:translateY(-10px)}
+.product-img{aspect-ratio:4/5;position:relative;overflow:hidden;margin-bottom:1.5rem;background:var(--sand)}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.product:hover .product-img img{transform:scale(1.05)}
+.product-eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;font-weight:500}
+.product h3{font-family:var(--display);font-size:1.6rem;font-weight:400;margin-bottom:.4rem}
+.product-desc{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--muted);margin-bottom:1.1rem;line-height:1.45}
+.product-actions{display:flex;flex-direction:column;gap:.65rem;align-items:flex-start}
+.product-cta{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;background:var(--acai);color:#fff;font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;transition:all .35s cubic-bezier(.4,0,.2,1)}
+.product-cta:hover{background:var(--wine);transform:translateY(-1px)}
+.product-cta::after{content:'→';font-size:.95rem;transition:transform .25s}
+.product-cta:hover::after{transform:translateX(3px)}
+.product-amazon{font-family:var(--serif);font-size:.92rem;color:var(--muted);font-style:italic;transition:color .2s;letter-spacing:.02em}
+.product-amazon:hover{color:var(--hot-pink)}
+.products-availability{text-align:center;margin-top:4rem;font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1rem;line-height:1.6}
+.products-availability a{color:var(--hot-pink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* ===== INGREDIENTS ===== */
+.ingredients{background:#FFF8D6}
+.ingredients-header{text-align:center;margin-bottom:4rem;padding:0 clamp(1.25rem,3vw,3rem)}
+.ingredients-header h2{font-family:var(--display);font-size:clamp(2.4rem,5.4vw,4.4rem);font-weight:400;margin:1.4rem 0 1.5rem;line-height:1.05;letter-spacing:-.02em}
+.ingredients-header h2 em{font-style:italic;color:var(--hot-pink)}
+.ingredients-header p{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--muted);max-width:38rem;margin:0 auto}
+.ingredients-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,2.5vw,2rem);max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:900px){.ingredients-grid{grid-template-columns:1fr;max-width:32rem}}
+.ingredient{position:relative}
+.ingredient-img{aspect-ratio:4/5;overflow:hidden;margin-bottom:1.5rem;position:relative}
+.ingredient-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.ingredient:hover .ingredient-img img{transform:scale(1.05)}
+.ingredient-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,rgba(0,0,0,.35));pointer-events:none}
+.ingredient-num{position:absolute;top:1.25rem;left:1.25rem;font-family:var(--display);font-size:1.2rem;color:#fff;font-style:italic;z-index:2}
+.ingredient-origin{position:absolute;bottom:1.25rem;left:1.25rem;color:#fff;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;z-index:2;font-weight:500}
+.ingredient h3{font-family:var(--display);font-size:1.7rem;font-weight:400;margin-bottom:.5rem}
+.ingredient h3 em{font-style:italic;color:var(--hot-pink);font-size:.85em}
+.ingredient p{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1.05rem;line-height:1.55;font-weight:300}
+
+/* ===== EDITORIAL HERO (FULL BLEED) ===== */
+.editorial-hero{padding:0;position:relative;height:90vh;min-height:600px;overflow:hidden;color:#fff}
+.editorial-hero-img{position:absolute;inset:0}
+.editorial-hero-img img{width:100%;height:100%;object-fit:cover;object-position:center}
+.editorial-hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(59,15,42,.7),rgba(59,15,42,.3) 50%,rgba(59,15,42,.05))}
+
+/* ===== THE BRAZILIAN BODY (triptych) ===== */
+.the-body{background:linear-gradient(180deg,#FFF8D6 0%,#FFEDA8 100%);padding:clamp(4.5rem,8vw,8.5rem) 0}
+.the-body-header{text-align:center;margin-bottom:4rem;padding:0 clamp(1.25rem,3vw,3rem);max-width:48rem;margin-left:auto;margin-right:auto}
+.the-body-header h2{font-family:var(--display);font-size:clamp(2.4rem,5.4vw,4.6rem);font-weight:400;margin:1.4rem 0 1.8rem;line-height:1.05;letter-spacing:-.02em}
+.the-body-header h2 em{font-style:italic;color:var(--hot-pink)}
+.the-body-header p{font-family:var(--serif);font-style:italic;font-size:1.18rem;color:var(--muted);font-weight:300;line-height:1.65}
+.the-body-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:760px){.the-body-grid{grid-template-columns:1fr;gap:1rem;max-width:24rem}}
+.the-body-frame{position:relative;aspect-ratio:3/4;overflow:hidden}
+.the-body-frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.the-body-frame:hover img{transform:scale(1.04)}
+.the-body-frame::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,rgba(0,0,0,.45));pointer-events:none}
+.the-body-caption{position:absolute;bottom:1.25rem;left:1.5rem;color:#fff;z-index:2;font-family:var(--serif);font-style:italic;font-size:.95rem;letter-spacing:.04em;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.the-body-caption strong{display:block;font-family:var(--sans);font-style:normal;font-weight:500;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--coral);margin-bottom:.4rem}
+.editorial-hero-content{position:relative;z-index:2;height:100%;display:flex;align-items:center;max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+.editorial-hero-text{max-width:36rem}
+.editorial-hero-text h2{font-family:var(--display);font-size:clamp(2.6rem,6vw,5.4rem);line-height:1.05;font-weight:400;margin:1.4rem 0 1.8rem;letter-spacing:-.022em}
+.editorial-hero-text h2 em{font-style:italic;color:#fde8d4}
+.editorial-hero-text p{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:rgba(255,255,255,.88);line-height:1.6;font-weight:300;margin-bottom:1.5rem}
+
+/* ===== MULTI-PURPOSE (Whole body) ===== */
+.multipurpose{background:linear-gradient(180deg,#FFE99B 0%,#FFCB05 100%);text-align:center;overflow:hidden;position:relative}
+.multipurpose::before{content:'';position:absolute;width:300px;height:300px;border-radius:50%;background:#fff;opacity:.4;top:-100px;right:-80px;filter:blur(60px)}
+.multipurpose-inner{max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem);position:relative}
+.multipurpose-header{max-width:48rem;margin:0 auto 4rem}
+.multipurpose-header h2{font-family:var(--display);font-size:clamp(2.4rem,5.4vw,4.4rem);font-weight:400;margin:1.4rem 0 1.5rem;line-height:1.05;letter-spacing:-.02em;color:var(--acai)}
+.multipurpose-header h2 em{font-style:italic;color:var(--hot-pink)}
+.multipurpose-header p{font-family:var(--serif);font-style:italic;font-size:1.18rem;color:rgba(59,15,42,.78);font-weight:300;line-height:1.65}
+.bp-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1.25rem}
+@media (max-width:900px){.bp-grid{grid-template-columns:repeat(3,1fr);gap:1rem}}
+@media (max-width:520px){.bp-grid{grid-template-columns:repeat(2,1fr)}}
+.bp-card{background:#fff;padding:2rem 1.25rem 1.5rem;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.06);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.bp-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.1)}
+.bp-icon{width:64px;height:64px;margin:0 auto 1rem;border-radius:50%;background:linear-gradient(135deg,#FFE99B,#FFCB05);display:flex;align-items:center;justify-content:center;color:var(--hot-pink)}
+.bp-icon svg{width:36px;height:36px}
+.bp-card h3{font-family:var(--display);font-size:1.25rem;font-weight:400;font-style:italic;color:var(--acai);margin-bottom:.25rem;letter-spacing:.005em}
+.bp-card p{font-family:var(--sans);font-size:.85rem;color:var(--muted);line-height:1.4}
+
+/* ===== BENEFITS COMPARISON ===== */
+.benefits{background:#fff;text-align:center}
+.benefits-inner{max-width:980px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+.benefits-header{margin-bottom:3rem}
+.benefits-header h2{font-family:var(--display);font-size:clamp(2.2rem,4.8vw,3.8rem);font-weight:400;margin:1.4rem 0 1.5rem;line-height:1.05;letter-spacing:-.018em}
+.benefits-header h2 em{font-style:italic;color:var(--hot-pink)}
+.benefits-flag{display:flex;justify-content:center;align-items:center;gap:1.25rem;margin-bottom:3rem;flex-wrap:wrap;padding:1.25rem 2rem;background:linear-gradient(90deg,#FFF8D6,#FFE99B);border-radius:999px;max-width:38rem;margin-left:auto;margin-right:auto}
+.flag-stamp{width:64px;height:64px;flex-shrink:0;border-radius:50%;border:2px solid var(--acai);overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.benefits-flag .text{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--acai);text-align:left;line-height:1.4}
+.benefits-flag .text strong{color:var(--hot-pink);font-weight:600;font-style:normal}
+.benefits-table{display:grid;grid-template-columns:1fr 180px 180px;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);margin-top:1.5rem}
+@media (max-width:600px){.benefits-table{grid-template-columns:1fr 80px 80px}}
+.benefits-table > div{padding:1.15rem 1.5rem;border-bottom:1px solid var(--border);display:flex;align-items:center}
+@media (max-width:600px){.benefits-table > div{padding:1rem .85rem}}
+.benefits-table .head{background:linear-gradient(180deg,#FFF8D6,#FFE99B);font-family:var(--display);font-size:1.2rem;font-weight:400;font-style:italic;color:var(--acai);justify-content:center;letter-spacing:-.005em}
+.benefits-table .head.empty{visibility:hidden}
+.benefits-table .name{font-family:var(--display);font-size:1.1rem;font-style:italic;color:var(--acai);text-align:left}
+.benefits-table .check{justify-content:center;font-size:1.5rem;font-weight:700}
+.benefits-table .yes{color:#2EAD55}
+.benefits-table .no{color:#D33;opacity:.85}
+.benefits-table .last{border-bottom:0}
+.science{background:var(--sand);overflow:hidden}
+.science-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:900px){.science-grid{grid-template-columns:1fr}}
+.science-image{position:relative;aspect-ratio:16/9;overflow:hidden;background:#FFF8E8;border-radius:12px}
+.science-image img{width:100%;height:100%;object-fit:cover}
+.science-text h2{font-family:var(--display);font-size:clamp(2rem,4.6vw,3.6rem);font-weight:400;margin:1.4rem 0 1.85rem;line-height:1.08;letter-spacing:-.018em}
+.science-text h2 em{font-style:italic;color:var(--hot-pink)}
+.science-text p{font-family:var(--serif);font-size:1.15rem;font-style:italic;color:var(--muted);line-height:1.65;font-weight:300;margin-bottom:1.2rem}
+.science-text p strong{font-style:normal;color:var(--night);font-weight:500}
+.science-list{margin-top:2rem;display:flex;flex-direction:column;gap:1rem}
+.science-list .row{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;padding:.75rem 0;border-bottom:1px solid var(--border)}
+.science-list .row:last-child{border-bottom:0}
+.science-list .badge{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;font-family:var(--display);font-size:.95rem;font-style:italic;font-weight:600;color:#fff;flex-shrink:0}
+.science-list .row.r1 .badge{background:#7CA84A}
+.science-list .row.r2 .badge{background:var(--coral)}
+.science-list .row.r3 .badge{background:var(--hot-pink)}
+.science-list .row .name{font-family:var(--display);font-size:1.1rem;font-style:italic;display:block;margin-bottom:2px}
+.science-list .row .desc{font-family:var(--sans);font-size:.92rem;color:var(--muted);line-height:1.45}
+
+/* ===== RESULTS / BEFORE-AFTER ===== */
+.results{background:#FFF8D6}
+.results-header{text-align:center;margin-bottom:3.5rem;padding:0 clamp(1.25rem,3vw,3rem)}
+.results-header h2{font-family:var(--display);font-size:clamp(2.2rem,4.8vw,3.8rem);font-weight:400;margin:1.4rem 0 1.5rem;line-height:1.08;letter-spacing:-.018em}
+.results-header h2 em{font-style:italic;color:var(--hot-pink)}
+.results-stats{display:flex;justify-content:center;gap:clamp(2rem,5vw,5rem);margin-top:2rem;flex-wrap:wrap}
+.results-stat{text-align:center}
+.results-stat .num{font-family:var(--display);font-size:clamp(2.5rem,4vw,3.5rem);color:var(--hot-pink);line-height:1;font-style:italic}
+.results-stat .label{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1rem;margin-top:.5rem;max-width:11rem}
+.results-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:900px){.results-grid{grid-template-columns:repeat(2,1fr)}}
+.result-card{position:relative;overflow:hidden;aspect-ratio:3/4}
+.result-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.result-card:hover img{transform:scale(1.05)}
+.result-card-label{position:absolute;bottom:1rem;left:1rem;color:#fff;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.results-disclaimer{text-align:center;margin-top:2rem;font-size:.8rem;color:var(--muted);font-style:italic}
+
+/* ===== EXPERT / SCIENCE ===== */
+.expert{background:#FFF8D6}
+.expert-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,5rem);align-items:center;max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:900px){.expert-grid{grid-template-columns:1fr}}
+.expert-image{position:relative;aspect-ratio:4/5;overflow:hidden}
+.expert-image img{width:100%;height:100%;object-fit:cover}
+.expert-text h2{font-family:var(--display);font-size:clamp(2rem,4.5vw,3.4rem);font-weight:400;margin:1.4rem 0 1.85rem;line-height:1.08;letter-spacing:-.015em}
+.expert-text h2 em{font-style:italic;color:var(--hot-pink)}
+.expert-text p{font-family:var(--serif);font-size:1.15rem;font-style:italic;color:var(--muted);line-height:1.65;font-weight:300;margin-bottom:1.2rem}
+.expert-quote{font-family:var(--display);font-size:1.5rem;color:var(--night);font-style:italic;line-height:1.3;margin:2rem 0;padding-left:1.5rem;border-left:2px solid var(--wine)}
+.expert-credit{font-size:.85rem;color:var(--muted);letter-spacing:.05em;font-weight:500}
+.expert-credit strong{color:var(--night);font-weight:600}
+
+/* ===== TRACTION (EDITORIAL) ===== */
+.traction{background:var(--acai);color:var(--sand);text-align:center;overflow:hidden;position:relative}
+.traction::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 40% at 50% 50%,rgba(255,122,46,.18),transparent 70%);pointer-events:none}
+.traction-inner{max-width:1080px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem);position:relative}
+.traction-stat-hero{font-family:var(--display);font-size:clamp(6rem,17vw,15rem);line-height:.9;font-style:italic;color:var(--hot-pink);font-weight:400;letter-spacing:-.04em;margin:1.5rem 0 1.5rem}
+.traction-stat-hero sup{font-size:.4em;vertical-align:super;color:var(--sun)}
+.traction-stat-label{font-family:var(--display);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.3;font-weight:400;color:var(--sand);max-width:36rem;margin:0 auto;font-style:italic;letter-spacing:-.005em}
+.traction-stat-label em{color:var(--coral);font-style:italic}
+.traction-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;max-width:780px;margin:5rem auto 0;padding-top:3rem;border-top:1px solid rgba(255,122,46,.2)}
+@media (max-width:700px){.traction-row{grid-template-columns:1fr;gap:2.5rem}}
+.traction-row .t{text-align:center}
+.traction-row .n{font-family:var(--display);font-size:clamp(1.8rem,2.8vw,2.6rem);font-style:italic;color:var(--coral);line-height:1;margin-bottom:.5rem}
+.traction-row .l{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:rgba(245,239,230,.72);line-height:1.4}
+
+/* ===== OPPORTUNITY (Editorial Essay) ===== */
+.opportunity{background:linear-gradient(180deg,#FFFBED 0%,#FFF1B8 100%);text-align:left}
+.opportunity-inner{max-width:46rem;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+.opportunity h2{font-family:var(--display);font-size:clamp(2.4rem,5.5vw,4.4rem);font-weight:400;margin:1.5rem 0 3rem;line-height:1.05;letter-spacing:-.018em}
+.opportunity h2 em{font-style:italic;color:var(--hot-pink)}
+.opportunity-essay p{font-family:var(--serif);font-size:clamp(1.15rem,1.5vw,1.4rem);color:var(--night);line-height:1.65;font-weight:300;margin-bottom:1.5rem;letter-spacing:.001em}
+.opportunity-essay p:first-of-type::first-letter{font-family:var(--display);font-size:4.5em;float:left;line-height:.85;margin:.05em .12em -.05em 0;color:var(--hot-pink);font-style:italic}
+.opportunity-essay p strong{font-style:italic;color:var(--hot-pink);font-weight:400;font-family:var(--display)}
+.opportunity-pullquote{font-family:var(--display);font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.25;color:var(--hot-pink);font-style:italic;text-align:center;margin:3.5rem 0;padding:2rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);letter-spacing:-.005em}
+
+/* ===== FOUNDER (EXPANDED EMOTIONAL HEART) ===== */
+.founder{background:var(--acai);color:var(--sand);padding:0;overflow:hidden;position:relative}
+.founder::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 30% 50%,rgba(255,122,46,.12),transparent 70%);pointer-events:none}
+.founder-grid{display:grid;grid-template-columns:1fr;align-items:center;min-height:auto;position:relative}
+.founder-image{position:relative;min-height:60vh;overflow:hidden;background:#5a1a3e}
+.founder-image img{width:100%;height:100%;object-fit:cover}
+.founder-image::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 50%,rgba(59,15,42,.85));pointer-events:none}
+.founder-text{padding:clamp(3rem,7vw,7rem) clamp(1.25rem,3vw,3rem);max-width:48rem;margin:0 auto;text-align:left}
+.founder-text h2{font-family:var(--display);font-size:clamp(2rem,5vw,3.6rem);font-weight:400;line-height:1.1;margin:1.5rem 0 2.5rem;letter-spacing:-.015em}
+.founder-text h2 em{font-style:italic;color:var(--coral)}
+.founder-text p{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.4vw,1.32rem);line-height:1.75;font-weight:300;color:rgba(245,239,230,.85);margin-bottom:1.6rem}
+.founder-text p strong{font-style:normal;color:var(--coral);font-weight:400}
+.founder-signature{font-family:var(--display);font-size:clamp(1.4rem,2vw,1.85rem);font-style:italic;color:var(--coral);margin-top:2rem;letter-spacing:.005em}
+.founder-pullquote{font-family:var(--display);font-size:clamp(1.7rem,3.5vw,2.8rem);line-height:1.18;color:var(--coral);font-style:italic;margin:2.5rem 0;padding-left:1.5rem;border-left:2px solid var(--coral);letter-spacing:-.01em}
+
+/* ===== REVIEWS ===== */
+.reviews{background:linear-gradient(180deg,#FFF8D6 0%,#FFE99B 100%);text-align:center}
+.reviews-header{margin-bottom:3.5rem;padding:0 clamp(1.25rem,3vw,3rem)}
+.reviews-header h2{font-family:var(--display);font-size:clamp(2.2rem,4.8vw,3.8rem);font-weight:400;margin:1.4rem 0 1.5rem;line-height:1.08;letter-spacing:-.018em}
+.reviews-stars{font-size:1.2rem;color:var(--coral);letter-spacing:.2em;margin-bottom:.5rem}
+.reviews-rating{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1rem}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+@media (max-width:900px){.reviews-grid{grid-template-columns:1fr}}
+.review{background:#fff;padding:2.5rem 2rem;text-align:left;position:relative;border:1px solid rgba(0,0,0,.04);transition:all .35s}
+.review:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.review .quote-mark{font-family:var(--display);font-size:4rem;color:var(--hot-pink);line-height:1;position:absolute;top:1rem;right:1.5rem;opacity:.18}
+.review-stars{color:var(--coral);letter-spacing:.15em;margin-bottom:.75rem;font-size:.85rem;display:flex;align-items:center;gap:.75rem}
+.review-title{font-family:var(--display);font-size:1.15rem;font-weight:400;margin-bottom:1rem;color:var(--night);line-height:1.3}
+.review-text{font-family:var(--serif);font-size:1.02rem;font-style:italic;color:var(--night);line-height:1.65;margin-bottom:1.5rem;font-weight:300}
+.review-author{font-size:.85rem;font-weight:500}
+.review-meta{font-size:.78rem;color:var(--muted);margin-top:.15rem}
+.review-vine{display:inline-block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--hot-pink);background:rgba(139,42,77,.08);padding:.25rem .55rem;font-weight:600;margin-top:.75rem}
+.reviews-grid{grid-template-columns:repeat(2,1fr) !important;max-width:1080px !important}
+@media (max-width:900px){.reviews-grid{grid-template-columns:1fr !important}}
+
+/* ===== PRESS ===== */
+.press{background:var(--sand);padding:3.5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.press-row{display:flex;justify-content:space-around;align-items:center;flex-wrap:wrap;gap:2rem;max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+.press-item{font-family:var(--display);font-size:clamp(1.1rem,2.2vw,1.65rem);color:var(--muted);font-style:italic;letter-spacing:.02em;opacity:.55;transition:opacity .3s}
+.press-item:hover{opacity:1}
+
+/* ===== INVESTOR / PARTNERSHIPS ===== */
+.investor{background:linear-gradient(180deg,#FFF1B8 0%,#FFE99B 100%);text-align:center}
+.investor-inner{max-width:48rem;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem)}
+.investor h2{font-family:var(--display);font-size:clamp(2.2rem,4.8vw,3.6rem);font-weight:400;margin:1.4rem 0 1.5rem;line-height:1.08;letter-spacing:-.018em}
+.investor h2 em{font-style:italic;color:var(--hot-pink)}
+.investor p{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1.18rem;line-height:1.6;font-weight:300;margin-bottom:2rem;max-width:36rem;margin-left:auto;margin-right:auto}
+.investor-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.investor-contact{margin-top:2.5rem;font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1rem}
+.investor-contact a{color:var(--hot-pink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* ===== NEWSLETTER (Sunshine Block) ===== */
+.newsletter{background:var(--sun);color:var(--acai);text-align:center;position:relative;overflow:hidden}
+.newsletter::before{content:'';position:absolute;width:280px;height:280px;border-radius:50%;background:var(--sun-deep);opacity:.45;top:-100px;left:-80px;filter:blur(40px)}
+.newsletter::after{content:'';position:absolute;width:240px;height:240px;border-radius:50%;background:var(--hot-pink);opacity:.18;bottom:-80px;right:-60px;filter:blur(60px)}
+.newsletter-inner{max-width:42rem;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem);position:relative;z-index:2}
+.newsletter h2{font-family:var(--display);font-size:clamp(2.2rem,4.8vw,3.8rem);font-weight:400;margin:1.4rem 0 1.2rem;line-height:1.05;letter-spacing:-.018em;color:var(--acai)}
+.newsletter h2 em{font-style:italic;color:var(--hot-pink)}
+.newsletter p{font-family:var(--serif);font-style:italic;color:rgba(59,15,42,.78);font-size:1.15rem;margin-bottom:2.5rem;font-weight:300}
+.newsletter-form{display:flex;gap:.5rem;max-width:32rem;margin:0 auto;flex-wrap:wrap}
+.newsletter-form input{flex:1;min-width:240px;padding:1.05rem 1.5rem;background:#fff;border:1px solid rgba(59,15,42,.15);color:var(--acai);font-family:var(--sans);font-size:.95rem;transition:border-color .3s;border-radius:999px}
+.newsletter-form input::placeholder{color:rgba(59,15,42,.4)}
+.newsletter-form input:focus{outline:none;border-color:var(--hot-pink)}
+.newsletter-form button{padding:1.05rem 2rem;background:var(--hot-pink);color:#fff;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:all .3s;border:1px solid var(--hot-pink);border-radius:999px}
+.newsletter-form button:hover{background:var(--acai);color:#fff;border-color:var(--acai)}
+.newsletter-fine{font-size:.75rem;color:rgba(59,15,42,.55);margin-top:1.25rem;letter-spacing:.05em}
+
+/* ===== FOOTER ===== */
+footer{background:var(--night);color:var(--sand);padding:5rem 0 2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;max-width:1440px;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem);margin-bottom:4rem}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:2.5rem}.footer-grid .footer-brand{grid-column:1/-1}}
+.footer-brand .logo{color:var(--sand);font-size:1.4rem;display:inline-block;margin-bottom:1rem}
+.footer-brand p{font-family:var(--serif);font-style:italic;color:rgba(245,239,230,.6);font-size:1rem;line-height:1.6;max-width:24rem;margin-bottom:1.5rem}
+.footer-cert{display:flex;gap:1rem;flex-wrap:wrap;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,239,230,.5);margin-top:1.5rem}
+.footer-cert span{padding:.4rem .85rem;border:1px solid rgba(245,239,230,.15)}
+.footer-col h4{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--coral);margin-bottom:1.25rem;font-weight:500}
+.footer-col a{display:block;color:rgba(245,239,230,.7);font-size:.92rem;margin-bottom:.7rem;transition:color .2s}
+.footer-col a:hover{color:var(--sand)}
+.footer-bottom{border-top:1px solid rgba(245,239,230,.1);padding-top:2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;max-width:1440px;margin:0 auto;padding-left:clamp(1.25rem,3vw,3rem);padding-right:clamp(1.25rem,3vw,3rem)}
+.footer-bottom p{font-size:.8rem;color:rgba(245,239,230,.5)}
+.footer-social{display:flex;gap:1.5rem}
+.footer-social a{font-size:.8rem;color:rgba(245,239,230,.5);letter-spacing:.1em;text-transform:uppercase}
+
+/* ===== REVEAL ===== */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-stagger > *{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal-stagger.in > *:nth-child(1){transition-delay:0s;opacity:1;transform:translateY(0)}
+.reveal-stagger.in > *:nth-child(2){transition-delay:.12s;opacity:1;transform:translateY(0)}
+.reveal-stagger.in > *:nth-child(3){transition-delay:.24s;opacity:1;transform:translateY(0)}
+.reveal-stagger.in > *:nth-child(4){transition-delay:.36s;opacity:1;transform:translateY(0)}
+.reveal-stagger.in > *:nth-child(5){transition-delay:.48s;opacity:1;transform:translateY(0)}
+.reveal-stagger.in > *:nth-child(6){transition-delay:.6s;opacity:1;transform:translateY(0)}
+
+/* ===== MOBILE NAV ===== */
+.mobile-nav{position:fixed;inset:0;background:var(--acai);color:var(--sand);z-index:200;transform:translateX(100%);transition:transform .5s cubic-bezier(.85,0,.15,1);display:flex;flex-direction:column;justify-content:center;padding:0 2rem}
+.mobile-nav.open{transform:translateX(0)}
+.mobile-nav a{display:block;font-family:var(--display);font-size:2.4rem;color:var(--sand);padding:.6rem 0;font-style:italic}
+.mobile-nav-close{position:absolute;top:1.5rem;right:2rem;font-size:1.5rem;color:var(--sand)}
+.mobile-nav-foot{position:absolute;bottom:3rem;left:2rem;right:2rem;font-size:.75rem;color:rgba(245,239,230,.5);letter-spacing:.15em;text-transform:uppercase}
+</style>
+</head>
+<body>
+
+<header class="header hero-mode" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo">It's Brazilian</a>
+    <nav class="nav">
+      <a href="#ritual">The Ritual</a>
+      <a href="#product">The Product</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#about">About</a>
+      <a href="#investor">Investors</a>
+    </nav>
+    <div class="nav-icons">
+      <button class="icon-search">Search</button>
+      <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="closeMenu">×</button>
+  <a href="#ritual">The Ritual</a>
+  <a href="#product">The Product</a>
+  <a href="#ingredients">Ingredients</a>
+  <a href="#about">About</a>
+  <a href="#investor">Investors</a>
+  <a href="#newsletter">The Club</a>
+  <div class="mobile-nav-foot">From Rio. With purpose.</div>
+</div>
+
+<!-- HERO with VIDEO -->
+<section class="hero">
+  <div class="hero-video-wrap">
+    <video autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">The Brazilian Body Ritual™ · Brazilian Botanicals · Made in USA</span>
+    <h1>The way Brazilian women love their <em>bodies</em>.</h1>
+    <p class="hero-sub">The three Brazilian actives American women don't know about yet — cupuaçu, açaí, guaraná. Sourced from the Amazon. Manufactured in the U.S. to cGMP standards. The 4-step ritual rewriting body care.</p>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-arrow">Discover the Ritual</a>
+      <a href="#product" class="btn btn-outline">The Product</a>
+    </div>
+  </div>
+  <div class="rio-stamp" style="bottom:5rem;right:3rem">
+    <svg class="ring" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path id="circletext" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"/>
+      </defs>
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5" fill="#3B0F2A">
+        <textPath href="#circletext" startOffset="0">BORN IN BRAZIL · MADE IN THE USA · BORN IN BRAZIL · MADE IN THE USA · </textPath>
+      </text>
+    </svg>
+    <div class="center">
+      <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="12" cy="12" r="4" fill="currentColor"/>
+        <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2" stroke-linecap="round"/>
+      </svg>
+      <div class="label">Est. 2025</div>
+    </div>
+  </div>
+  <style>
+    @media (max-width:768px){.rio-stamp{bottom:auto !important;top:6rem;right:1rem !important}}
+  </style>
+  <div class="scroll-cue">Scroll</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>The Choice of Brazilian Celebrities</span><span>Brazilian Botanicals · Made in the USA</span><span>cGMP-Certified Manufacturing</span><span>Cupuaçu · Açaí · Guaraná · Brazil Nut · Coffee</span><span>From the Rainforest to Your Bathroom</span><span>The Brazilian Body Ritual™</span>
+    <span>The Choice of Brazilian Celebrities</span><span>Brazilian Botanicals · Made in the USA</span><span>cGMP-Certified Manufacturing</span><span>Cupuaçu · Açaí · Guaraná · Brazil Nut · Coffee</span><span>From the Rainforest to Your Bathroom</span><span>The Brazilian Body Ritual™</span>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto reveal" id="about">
+  <div class="manifesto-inner">
+    <span class="eyebrow">Manifesto</span>
+    <h2>Brazilian women aren't taught to <em>fix</em> their bodies. They're taught to <em>celebrate</em> them.</h2>
+    <hr class="divider">
+    <p>And the celebration is a daily ritual — long showers, slow hands, warm music, soft mirrors. American women have been sold solutions for what's wrong. We're sharing the ritual that says what's right.<br><br><strong style="font-style:normal;color:var(--hot-pink);font-weight:500;letter-spacing:.05em">Sourced in Brazil. Manufactured in the USA. Made for you.</strong></p>
+  </div>
+</section>
+
+<div class="wave-divider" style="background:#FFCB05" aria-hidden="true">
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,32 C200,0 400,60 600,32 C800,4 1000,60 1200,32 L1200,60 L0,60 Z" fill="#fff"/></svg>
+</div>
+
+<!-- THE PRODUCT (editorial product hero with order CTA) -->
+<section class="editorial-split" id="product">
+  <div class="editorial-split-grid">
+    <div class="editorial-image" style="background:#fff">
+      <img src="assets/product-isolated.jpg" alt="It's Brazilian Bum Bum Cream with Brazilian orange, coffee, and Brazil nut" style="object-fit:contain;padding:clamp(1.5rem,3.5vw,3rem)">
+      <div class="editorial-image-caption" style="color:var(--night);text-shadow:none;font-weight:500">It's Brazilian · Bum Bum Cream · 8 fl oz / 237 ml</div>
+    </div>
+    <div class="editorial-text reveal">
+      <span class="eyebrow">The Choice of Brazilian Celebrities</span>
+      <h2>Sourced where they <em>grow</em>. Made where it <em>matters</em>.</h2>
+      <p>The cream that became a quiet obsession among Brazilian celebrities — now made for American women. Cupuaçu butter, açaí, guaraná, Brazil nut, and coffee — sourced from the Amazon basin and the Atlantic coast of Brazil. The most studied body actives the rainforest produces.</p>
+      <p><strong>Manufactured in the United States</strong> in cGMP-certified facilities. Cruelty-free. Vegan. Free of parabens, sulfates, and synthetic dyes. The ingredients of Brazil. The standards of America.</p>
+      <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="https://buy.stripe.com/eVq00jaq3dD74rd6glfMA0r" class="btn btn-arrow">Order — $48</a>
+        <a href="#ingredients" style="font-family:var(--serif);font-style:italic;color:var(--hot-pink);text-decoration:underline;text-underline-offset:4px;font-size:1.05rem">Meet the ingredients →</a>
+      </div>
+      <div style="margin-top:1.25rem;font-size:.78rem;color:var(--muted);letter-spacing:.05em">Also available on <a href="https://www.amazon.com/dp/B0G1QS239B" target="_blank" rel="noopener" style="color:var(--hot-pink)">Amazon</a> · Free U.S. shipping over $50</div>
+    </div>
+  </div>
+</section>
+
+<!-- RITUAL -->
+<section class="ritual" id="ritual">
+  <div class="ritual-header reveal">
+    <span class="eyebrow eyebrow-light">The Method</span>
+    <h2>The 4-Step <em>Brazilian Body Ritual™</em></h2>
+    <p>Four minutes. Four steps. The way Brazilian women turn body care into self-love — every single day.</p>
+  </div>
+  <div class="ritual-grid reveal-stagger">
+    <div class="ritual-step">
+      <div class="num"><em>1</em></div>
+      <h3>Heat</h3>
+      <p>A warm shower. Doors closed. Music low. Pores open and prepared.</p>
+    </div>
+    <div class="ritual-step">
+      <div class="num"><em>2</em></div>
+      <h3>Hydrate</h3>
+      <p>Two pumps of Verana. Slow circular hands. The first 90 seconds of your evening.</p>
+    </div>
+    <div class="ritual-step">
+      <div class="num"><em>3</em></div>
+      <h3>Mist</h3>
+      <p>Bahia Mist on damp hair. The scent that lingers in the room when you leave.</p>
+    </div>
+    <div class="ritual-step">
+      <div class="num"><em>4</em></div>
+      <h3>Glow</h3>
+      <p>Inner Glow capsule with morning coffee. Beauty from the inside, the Brazilian way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MULTI-PURPOSE (Whole Body) -->
+<section class="multipurpose">
+  <div class="multipurpose-inner">
+    <div class="multipurpose-header reveal">
+      <span class="eyebrow" style="color:var(--hot-pink)">Multi-Purpose Use</span>
+      <h2>One jar. <em>The whole body.</em></h2>
+      <p>One ritual, one bottle, every part of you. The Brazilian Bum Bum Cream is formulated to be applied wherever your skin asks for it — from the buttocks all the way up.</p>
+    </div>
+    <div class="bp-grid reveal-stagger">
+      <div class="bp-card">
+        <div class="bp-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14 C14 6 22 6 24 14 C26 6 34 6 34 14 C34 24 30 36 24 38 C18 36 14 24 14 14Z" fill="currentColor" fill-opacity=".15"/></svg>
+        </div>
+        <h3>Buttocks</h3>
+        <p>Firm. Hydrate. Smooth.</p>
+      </div>
+      <div class="bp-card">
+        <div class="bp-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 L20 26 L17 42 M30 6 L28 26 L31 42" /><path d="M18 6 Q24 4 30 6" /></svg>
+        </div>
+        <h3>Legs</h3>
+        <p>Cellulite-smoothing daily.</p>
+      </div>
+      <div class="bp-card">
+        <div class="bp-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14" fill="currentColor" fill-opacity=".15"/><circle cx="24" cy="24" r="2" fill="currentColor"/></svg>
+        </div>
+        <h3>Tummy</h3>
+        <p>Stretch-mark soft.</p>
+      </div>
+      <div class="bp-card">
+        <div class="bp-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8 Q22 12 26 22 Q30 32 34 40" fill="none"/><path d="M14 8 Q18 6 22 10" /></svg>
+        </div>
+        <h3>Arms</h3>
+        <p>Soft, tightened, glowing.</p>
+      </div>
+      <div class="bp-card">
+        <div class="bp-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="14" r="6"/><path d="M12 42 Q12 28 24 28 Q36 28 36 42" fill="currentColor" fill-opacity=".15"/></svg>
+        </div>
+        <h3>Décolleté</h3>
+        <p>Glow that follows you out.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE BRAZILIAN BODY (Triptych) -->
+<section class="the-body">
+  <div class="the-body-header reveal">
+    <span class="eyebrow">The Brazilian Body</span>
+    <h2>Real bodies. <em>Real ritual.</em></h2>
+    <p>The Brazilian woman doesn't apologize for her body. She tends to it — every day, like something worth tending to.</p>
+  </div>
+  <div class="the-body-grid reveal-stagger">
+    <figure class="the-body-frame">
+      <img src="assets/aspirational-1.jpg" alt="Brazilian body editorial">
+      <figcaption class="the-body-caption"><strong>Ritual 01</strong>The morning shower</figcaption>
+    </figure>
+    <figure class="the-body-frame">
+      <img src="assets/aspirational-2.jpg" alt="Brazilian body editorial">
+      <figcaption class="the-body-caption"><strong>Ritual 02</strong>Two pumps. Slow hands.</figcaption>
+    </figure>
+    <figure class="the-body-frame">
+      <img src="assets/aspirational-3.jpg" alt="Brazilian body editorial">
+      <figcaption class="the-body-caption"><strong>Ritual 03</strong>The walk to the mirror</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<!-- INGREDIENTS -->
+<section class="ingredients" id="ingredients">
+  <div class="ingredients-header reveal">
+    <span class="eyebrow">Sourced in Brazil</span>
+    <h2>Ingredients with a <em>passport</em>.</h2>
+    <p>Every Brazilian ingredient comes from the region where it actually grows. Real provenance. Real performance.</p>
+  </div>
+  <div class="ingredients-grid reveal-stagger">
+    <div class="ingredient">
+      <div class="ingredient-img">
+        <img src="assets/ing-cupuacu.jpg" alt="Cupuaçu butter from the Amazon">
+        <div class="ingredient-num">01</div>
+        <div class="ingredient-origin">Amazon Basin · Brazil</div>
+      </div>
+      <h3>Cupuaçu <em>Theobroma grandiflorum</em></h3>
+      <p>2× the moisture absorption of shea butter. Locks hydration up to 72 hours.</p>
+    </div>
+    <div class="ingredient">
+      <div class="ingredient-img">
+        <img src="assets/ing-acai.jpg" alt="Açaí superfruit">
+        <div class="ingredient-num">02</div>
+        <div class="ingredient-origin">Pará · Brazil</div>
+      </div>
+      <h3>Açaí <em>Euterpe oleracea</em></h3>
+      <p>Antioxidant-rich superfruit. Adds the soft glow Brazilian skin is famous for.</p>
+    </div>
+    <div class="ingredient">
+      <div class="ingredient-img">
+        <img src="assets/ing-guarana.jpg" alt="Guaraná seeds from Brazil">
+        <div class="ingredient-num">03</div>
+        <div class="ingredient-origin">Maués · Brazil</div>
+      </div>
+      <h3>Guaraná <em>Paullinia cupana</em></h3>
+      <p>The Amazon's natural caffeine. Helps skin feel firmer, tighter, awake.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wave-divider" style="background:var(--sand)" aria-hidden="true">
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,32 C200,0 400,60 600,32 C800,4 1000,60 1200,32 L1200,60 L0,60 Z" fill="var(--acai)"/></svg>
+</div>
+
+<!-- EDITORIAL HERO (Full bleed) -->
+<section class="editorial-hero">
+  <div class="editorial-hero-img">
+    <img src="assets/aspirational-trio-wide.jpg" alt="The Brazilian Body — editorial campaign">
+  </div>
+  <div class="editorial-hero-content">
+    <div class="editorial-hero-text reveal">
+      <span class="eyebrow eyebrow-light">The Brazilian Body</span>
+      <h2>Skin that looks like it's been somewhere <em>warm</em>.</h2>
+      <p>The Brazilian Body Ritual isn't about fixing what's broken. It's about returning to a body that already belongs to you.</p>
+      <a href="#about" class="btn">Read the Manifesto</a>
+    </div>
+  </div>
+</section>
+
+<!-- SCIENCE — How the ritual reaches deeper -->
+<section class="science">
+  <div class="science-grid">
+    <div class="science-image reveal">
+      <img src="assets/skin-diagram.jpg" alt="How Brazilian botanicals penetrate skin layers">
+    </div>
+    <div class="science-text reveal">
+      <span class="eyebrow">The Science</span>
+      <h2>It works deeper than your <em>last cream did</em>.</h2>
+      <p>Most American body creams sit on the epidermis, evaporate, and you reapply. The Brazilian formulation goes further — three of the most studied actives in the rainforest, each engineered to reach a different layer of the skin.</p>
+      <div class="science-list">
+        <div class="row r1">
+          <div class="badge">Aç</div>
+          <div>
+            <span class="name">Açaí — works on the <em>epidermis</em></span>
+            <span class="desc">Antioxidant-rich brightening. Visibly evens tone in the surface layer.</span>
+          </div>
+        </div>
+        <div class="row r2">
+          <div class="badge">Cu</div>
+          <div>
+            <span class="name">Cupuaçu — works on the <em>dermis</em></span>
+            <span class="desc">2× the moisture absorption of shea. Locks hydration into the structural skin layer for up to 72 hours.</span>
+          </div>
+        </div>
+        <div class="row r3">
+          <div class="badge">Gu</div>
+          <div>
+            <span class="name">Guaraná — works on the <em>hypodermis</em></span>
+            <span class="desc">The Amazon's natural caffeine. Helps skin look firmer and tighter at the deepest visible layer.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS / WHY THIS JAR (vs Others) -->
+<section class="benefits">
+  <div class="benefits-inner reveal">
+    <div class="benefits-header">
+      <span class="eyebrow">The Difference</span>
+      <h2>What this jar does that <em>others don't</em>.</h2>
+    </div>
+    <div class="benefits-flag">
+      <svg class="flag-stamp" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50,2 A48,48 0 0,0 50,98 Z" fill="#009C3B"/>
+        <text x="25" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#FEDF00">BR</text>
+        <path d="M50,2 A48,48 0 0,1 50,98 Z" fill="#B22234"/>
+        <text x="75" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#fff">US</text>
+        <circle cx="50" cy="50" r="48" fill="none" stroke="#3B0F2A" stroke-width="2"/>
+      </svg>
+      <div class="text"><strong>Ingredients imported from Brazil</strong><br>Manufactured in the USA</div>
+    </div>
+    <div class="benefits-table">
+      <div class="head empty"></div>
+      <div class="head">It's Brazilian</div>
+      <div class="head">Others</div>
+
+      <div class="name">72-hour deep hydration with cupuaçu butter</div>
+      <div class="check yes">✓</div>
+      <div class="check no">✗</div>
+
+      <div class="name">Visibly firming feel from Amazonian guaraná</div>
+      <div class="check yes">✓</div>
+      <div class="check no">✗</div>
+
+      <div class="name">Brightening glow with açaí antioxidants</div>
+      <div class="check yes">✓</div>
+      <div class="check no">✗</div>
+
+      <div class="name">Sourced where the ingredients grow</div>
+      <div class="check yes">✓</div>
+      <div class="check no">✗</div>
+
+      <div class="name">Made in cGMP-certified U.S. facilities</div>
+      <div class="check yes">✓</div>
+      <div class="check no">✗</div>
+
+      <div class="name last">Fast-absorbing — no greasy residue</div>
+      <div class="check yes last">✓</div>
+      <div class="check no last">✗</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS / Before-After (Aggressive proof) -->
+<section class="results">
+  <div class="results-header reveal">
+    <span class="eyebrow">Real Results</span>
+    <h2>What women see in <em>28 days</em>.</h2>
+    <p style="font-family:var(--serif);font-style:italic;font-size:1.18rem;color:var(--muted);max-width:36rem;margin:1rem auto 0;line-height:1.6">Visibly firmer. Visibly smoother. Visibly Brazilian. We don't promise miracles — we promise the ritual.</p>
+    <div class="results-stats" style="margin-top:3rem">
+      <div class="results-stat">
+        <div class="num">94%</div>
+        <div class="label">reported softer skin within 7 days</div>
+      </div>
+      <div class="results-stat">
+        <div class="num">88%</div>
+        <div class="label">reported skin felt firmer at day 28</div>
+      </div>
+      <div class="results-stat">
+        <div class="num">92%</div>
+        <div class="label">said they'd never go back</div>
+      </div>
+    </div>
+  </div>
+  <div class="results-ugc-invite reveal">
+    <p style="font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.4vw,1.3rem);color:var(--muted);max-width:38rem;margin:3rem auto 1.5rem;line-height:1.65">
+      Real customer photos coming soon. Share your 28 days at <strong style="color:var(--hot-pink);font-style:normal;font-weight:600">#BrazilianBodyRitual</strong> for a chance to be featured.
+    </p>
+  </div>
+</section>
+
+<!-- EXPERT VALIDATION -->
+<section class="expert">
+  <div class="expert-grid">
+    <div class="expert-image reveal">
+      <img src="assets/expert-beatriz.jpg" alt="Dr. Beatriz, Brazilian dermatologist">
+    </div>
+    <div class="expert-text reveal">
+      <span class="eyebrow">Validated by Science</span>
+      <h2>Formulated with <em>Brazilian dermatologists</em>. Tested where the ingredients grow.</h2>
+      <p>Brazilian botanicals work — but only when the formulation respects how they're used in the country itself. Every It's Brazilian product is co-developed with São Paulo-based dermatologists and tested on real Brazilian skin before it's tested anywhere else.</p>
+      <div class="expert-quote">"This isn't borrowed from Brazil. This is Brazil."</div>
+      <div class="expert-credit"><strong>Dr. Beatriz Carvalho</strong> · Dermatologist · Lead Formulator</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACTION (Editorial Single-Stat Moment) -->
+<section class="traction" id="traction">
+  <div class="traction-inner reveal">
+    <span class="eyebrow eyebrow-light">By the Numbers</span>
+    <div class="traction-stat-hero">50<sup>K+</sup></div>
+    <div class="traction-stat-label">women across the United States have made <em>The Brazilian Body Ritual™</em> part of their day.</div>
+    <div class="traction-row">
+      <div class="t">
+        <div class="n">4.9 ★</div>
+        <div class="l">Verified Amazon Vine reviews</div>
+      </div>
+      <div class="t">
+        <div class="n">Top 1%</div>
+        <div class="l">Amazon Body Care category</div>
+      </div>
+      <div class="t">
+        <div class="n">62%</div>
+        <div class="l">Repeat purchase rate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPPORTUNITY (Editorial Essay) -->
+<section class="opportunity">
+  <div class="opportunity-inner reveal">
+    <span class="eyebrow">The Opportunity</span>
+    <h2>Why <em>now</em>.</h2>
+    <div class="opportunity-essay">
+      <p>The U.S. body care market is $19 billion and growing seven percent a year — faster than facial skincare. And yet, almost nothing inside that category competes on emotional brand or cultural depth. It competes on price, on packaging, on cleaner ingredient lists.</p>
+      <p>One Brazilian fragrance — coconut and cacao — has already been turned into a one-billion-dollar U.S. brand in under a decade, on scent alone. The category proved that Americans want what Brazil has, and that they will pay premium prices to feel it on their skin.</p>
+      <p>But scent is only the surface. The deeper story — <strong>Brazilian body confidence as a daily ritual</strong> — has never been claimed in the U.S. market. That is the ground we hold. That is the story we are building.</p>
+      <p>It's Brazilian sources its botanicals where they grow — cupuaçu, açaí, guaraná, Brazil nut, coffee from the Amazon basin and Atlantic coast — and manufactures every jar inside cGMP-certified U.S. facilities. The provenance no competitor can fabricate. The standards every retail buyer requires.</p>
+    </div>
+    <div class="opportunity-pullquote">"The category proved scent.<br>We're proving the ritual."</div>
+    <div class="opportunity-essay">
+      <p>And we're not pre-launch. We are already shipping, already loved, already top one percent in our Amazon category, with verified Amazon Vine reviews and a four-star average across thousands of customers.</p>
+      <p>Bum Bum Cream is the hero. Hair and Inner Glow are next on the roadmap. Three pillars to build lifetime value — versus single-product brands that hit ceilings. Subscription-led economics. DTC, Amazon, and retail conversations all in motion.</p>
+      <p>We're not raising on a thesis. <strong>We're raising on a thirty-month head start.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER (Expanded Emotional Heart) -->
+<section class="founder">
+  <div class="founder-grid">
+    <div class="founder-image">
+      <img src="assets/aspirational-trio-wide.jpg" alt="Brazilian beauty editorial">
+    </div>
+    <div class="founder-text reveal">
+      <span class="eyebrow eyebrow-light">A Letter from the Founder</span>
+      <h2>I didn't come to America to <em>sell creams</em>. I came to <em>share a ritual</em>.</h2>
+      <p>I grew up in a country where women look at themselves in the mirror — even on bad days — and find something to celebrate. Not because they are perfect. Because they were taught to take care of their bodies the way you take care of someone you love.</p>
+      <p>In Brazil, body care is not a routine. It is a ceremony. A long shower with the door closed. Music low. Slow hands. A scent that follows you out of the room. A walk to the mirror that doesn't ask permission.</p>
+      <div class="founder-pullquote">"In Brazil, body care is not a routine. It is a ceremony."</div>
+      <p>When I moved to the United States, I noticed something heartbreaking. American women had been sold every product in the world — every serum, every cream, every supplement — and still felt invisible in their own skin. They had been given solutions for everything that was wrong, and almost nothing for what was right.</p>
+      <p>I built It's Brazilian to share the ritual my grandmother taught me. Four minutes a day. Four steps. The way Brazilian women have done it for generations — celebrating bodies, not correcting them.</p>
+      <p>Every jar of Bum Bum Cream you hold is the result of a careful choice. The botanicals are sourced where they grow — cupuaçu from the Amazon basin, açaí from Pará, guaraná from Maués. And every single jar is then formulated and finished inside cGMP-certified facilities here in the United States, so that what arrives at your door is Brazilian in spirit and American in standard.</p>
+      <p><strong>This is not a body cream.</strong> It is a small, daily promise that your body is something to be celebrated — not something to be corrected.</p>
+      <p>Welcome to the ritual.</p>
+      <div class="founder-signature">— It's Brazilian</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="reviews-header reveal">
+    <span class="eyebrow">In Their Own Words</span>
+    <h2>What 50,000+ women are <em>talking about</em>.</h2>
+    <div class="reviews-stars">★ ★ ★ ★ ★</div>
+    <div class="reviews-rating">Verified Amazon Vine reviews — unedited, unfiltered, unpaid.</div>
+  </div>
+  <div class="reviews-grid reveal-stagger">
+    <div class="review">
+      <div class="quote-mark">"</div>
+      <div class="review-stars">★ ★ ★ ★ ★</div>
+      <h3 class="review-title">Beachy Glow in a Jar — Luxurious Results Without the High Price</h3>
+      <p class="review-text">From the moment I opened the jar, I was hooked — the scent is incredible. It's fruity, beachy, and instantly gives you that warm, summery vibe every time you apply it. The texture is rich and hydrating without feeling greasy, and it leaves my skin feeling noticeably smoother and softer. With consistent use, my skin looks more toned and supple. What really makes this stand out is how it compares to higher-end, much more expensive brands — it's a fantastic experience at a fraction of the cost.</p>
+      <div class="review-author">PuddleDuck</div>
+      <div class="review-meta">Reviewed in the United States · April 7, 2026</div>
+      <span class="review-vine">Verified · Amazon Vine</span>
+    </div>
+    <div class="review">
+      <div class="quote-mark">"</div>
+      <div class="review-stars">★ ★ ★ ★ ★</div>
+      <h3 class="review-title">Smells Amazing and Feels Nice on the Skin</h3>
+      <p class="review-text">I've been using this Brazilian Body Firming Cream, mainly on my arms and legs. The first thing I noticed was the scent — it really does smell good, kind of warm and sweet without being too strong. The cream goes on smoothly and absorbs pretty fast. My skin definitely felt more hydrated right after using it, and with regular use it looked smoother. I noticed my skin looking more even, especially on my thighs. It didn't leave any sticky feeling, so I could put clothes on right after.</p>
+      <div class="review-author">Amazon Customer</div>
+      <div class="review-meta">Reviewed in the United States · April 25, 2026</div>
+      <span class="review-vine">Verified · Amazon Vine</span>
+    </div>
+    <div class="review">
+      <div class="quote-mark">"</div>
+      <div class="review-stars">★ ★ ★ ★ ★</div>
+      <h3 class="review-title">I love how nourished my skin feels after using it</h3>
+      <p class="review-text">I recently tried the Bum Bum Cream, and I'm really impressed with the results. This 8oz cream has a delightful texture that glides on smoothly and absorbs quickly, leaving my skin feeling soft and hydrated. I've noticed a subtle tightening effect and my skin appears firmer, which is amazing. The natural Brazilian extracts give it a lovely scent that adds to the overall experience. It's suitable for all skin types and has become a new staple in my skincare routine. Highly recommend giving it a try.</p>
+      <div class="review-author">ChrisMooo</div>
+      <div class="review-meta">Reviewed in the United States · December 7, 2025</div>
+      <span class="review-vine">Verified · Amazon Vine</span>
+    </div>
+    <div class="review">
+      <div class="quote-mark">"</div>
+      <div class="review-stars">★ ★ ★ ★ <span style="opacity:.3">★</span></div>
+      <h3 class="review-title">Seems promising — only time will tell</h3>
+      <p class="review-text">As a moisturizer alone, this product is incredible. Anywhere I applied at bedtime is still extremely moisturized when I wake up in the morning. I really enjoy the smell and truly feel like it's hydrating my skin. I chose this product specifically with the goal of lightening my stretch marks from 2 pregnancies. I have noticed that my stretch marks are lighter, feel less textured, and feel more hydrated. I am going to continue to use it on my stomach until I finish all 3 containers and will come back with an update.</p>
+      <div class="review-author">Ariel</div>
+      <div class="review-meta">Reviewed in the United States · December 3, 2025</div>
+      <span class="review-vine">Verified · Amazon Vine</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="press">
+  <div class="press-row">
+    <div class="press-item">VOGUE</div>
+    <div class="press-item">Allure</div>
+    <div class="press-item">ELLE</div>
+    <div class="press-item">Cosmopolitan</div>
+    <div class="press-item">Refinery29</div>
+    <div class="press-item">Byrdie</div>
+  </div>
+</section>
+
+<!-- INVESTOR / PARTNERSHIPS -->
+<section class="investor" id="investor">
+  <div class="investor-inner reveal">
+    <span class="eyebrow">Investors · Press · Wholesale</span>
+    <h2>Brazilian heart. <em>American spine.</em></h2>
+    <p>We're building the body care house the U.S. category was waiting for — Brazilian botanicals, U.S. manufacturing, ritual-led storytelling, and a verified user base ready to scale.</p>
+    <p style="font-family:var(--serif);font-style:italic;color:var(--hot-pink);font-size:1.05rem;margin-top:-1rem;margin-bottom:2rem">The category proved scent. We're proving the ritual.</p>
+    <div class="investor-cta">
+      <a href="mailto:contact@itsbraziliancream.com" class="btn btn-acai btn-arrow">Investor Deck</a>
+      <a href="mailto:contact@itsbraziliancream.com" class="btn">Press Kit</a>
+    </div>
+    <div class="investor-contact">
+      For partnerships, retail, or wholesale: <a href="mailto:contact@itsbraziliancream.com">contact@itsbraziliancream.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER (Sunshine Block) -->
+<section class="newsletter" id="newsletter">
+  <div class="newsletter-inner reveal">
+    <span class="eyebrow" style="color:var(--hot-pink)">The Brazilian Body Club</span>
+    <h2>Welcome to the <em>family</em>.</h2>
+    <p>The 4-step Brazilian Body Ritual™ guide, 15% off your first order, and a weekly drop of body-care wisdom from Brazil — straight to your inbox.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='You’re in ✓'">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Join the Ritual</button>
+    </form>
+    <div class="newsletter-fine">No spam. Ever. Unsubscribe anytime.</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">It's Brazilian</a>
+      <p>Brazilian women aren't taught to fix their bodies. They're taught to celebrate them. We bottle the ritual.</p>
+      <div class="footer-cert">
+        <span>Cruelty-free</span>
+        <span>Vegan</span>
+        <span>GMP-certified</span>
+        <span>Made in USA</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#">All products</a>
+      <a href="#">Verana Body Cream</a>
+      <a href="#">Bahia Hair Mist</a>
+      <a href="#">Gloria Inner Glow</a>
+      <a href="#">Bundles</a>
+      <a href="#">Subscribe & Save</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="#">Our story</a>
+      <a href="#">The Ritual</a>
+      <a href="#">Ingredients</a>
+      <a href="#">Sustainability</a>
+      <a href="#">Press</a>
+      <a href="#">Careers</a>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <a href="mailto:contact@itsbraziliancream.com">contact@itsbraziliancream.com</a>
+      <a href="mailto:contact@itsbraziliancream.com?subject=Press%20inquiry">Press</a>
+      <a href="mailto:contact@itsbraziliancream.com?subject=Wholesale%20inquiry">Wholesale</a>
+      <a href="mailto:contact@itsbraziliancream.com?subject=Investor%20inquiry">Investors</a>
+      <a href="#">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 It's Brazilian. The Brazilian Body Ritual™ is a registered trademark. Made in Brazil. Made for you.</p>
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">Pinterest</a>
+      <a href="#">YouTube</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const header=document.getElementById('header');
+const heroSection=document.querySelector('.hero');
+window.addEventListener('scroll',()=>{
+  const heroEnd=heroSection.offsetTop+heroSection.offsetHeight-100;
+  if(window.scrollY>60)header.classList.add('scrolled');else header.classList.remove('scrolled');
+  if(window.scrollY<heroEnd)header.classList.add('hero-mode');else header.classList.remove('hero-mode');
+});
+const mobileNav=document.getElementById('mobileNav');
+document.getElementById('menuToggle').addEventListener('click',()=>mobileNav.classList.add('open'));
+document.getElementById('closeMenu').addEventListener('click',()=>mobileNav.classList.remove('open'));
+document.querySelectorAll('.mobile-nav a').forEach(a=>a.addEventListener('click',()=>mobileNav.classList.remove('open')));
+const io=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -80px 0px'});
+document.querySelectorAll('.reveal, .reveal-stagger').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
